@@ -215,7 +215,7 @@ public class ConversorMonedas {
                 System.out.println(" Historial cargado: " + historial.size() + " conversiones previas.");
             }
         } catch (IOException e) {
-            System.out.println("⚠  No se pudo cargar el historial. Se inicia uno nuevo.");
+            System.out.println("⚠  No se pudo cargar el historial lo siento. Se inicia uno nuevo.");
         }
     }
 
